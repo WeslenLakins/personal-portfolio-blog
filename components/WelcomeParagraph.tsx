@@ -7,8 +7,9 @@ export default function WelcomeParagraph() {
         Hi, I'm <span className="text-blue-600 dark:text-blue-400">Weslen</span> ⚖️👨‍💻👋
       </h1>
       <p className="mt-6 text-lg leading-7 text-gray-500 dark:text-gray-400">
-        Thank you for visiting my personal blog. This is where I share my insights related to law,
-        technology, and various other interests. Any opinions expressed here are entirely my own.
+        Thank you for visiting my personal blog — WTL Thoughts. This is where I share my thoughts,
+        research, and insights related to law, technology, and various other interests. Anything
+        expressed here is entirely the author’s own.
       </p>
     </div>
   )
