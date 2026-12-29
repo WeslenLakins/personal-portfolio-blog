@@ -6,7 +6,7 @@ const siteMetadata = {
   description: 'A collection of articles, notes, and blog posts by Weslen T. Lakins.',
   language: 'en-us',
   theme: 'system', // system, dark or light
-  siteUrl: 'https://weslenlakins.com',
+  siteUrl: 'https://www.weslakins.com',
   siteRepo: 'https://github.com/WeslenLakins/personal-portfolio-blog',
   siteLogo: '/static/images/logo.png',
   socialBanner: '/static/images/twitter-card.png',
