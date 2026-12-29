@@ -8,8 +8,9 @@ export default function WelcomeParagraph() {
       </h1>
       <p className="mt-6 text-lg leading-7 text-gray-500 dark:text-gray-400">
         Thank you for visiting my personal blog — WTL Thoughts. This is where I share my thoughts,
-        research, and insights related to law, technology, and various other interests. Anything
-        expressed here is entirely the author’s own.
+        research, and insights related to law, technology, and various other interests. Any thoughts
+        or opinions expressed here are entirely the author’s own and do not represent the views of
+        any firm or institution.
       </p>
     </div>
   )
