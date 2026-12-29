@@ -85,7 +85,7 @@ export default function Home({ posts }) {
       )}
       {siteMetadata.newsletter?.provider && (
         <div className="flex items-center justify-center pt-4">
-          <NewsletterForm title="Subscribe to WTL Thoughts" />
+          <NewsletterForm title="Join the WTL Thoughts mailing list" />
         </div>
       )}
     </>
