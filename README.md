@@ -115,4 +115,6 @@ I'm Weslen T. Lakins, a legal professional with a passion for technology and dat
 
 ## Credits and license
 
-This site is based on [Tailwind Nextjs Starter Blog](https://github.com/timlrx/tailwind-nextjs-starter-blog) by Timothy Lin. The code is available under the [MIT License](LICENSE), copyright (c) 2021 Timothy Lin.
+This site is based on [Tailwind Nextjs Starter Blog](https://github.com/timlrx/tailwind-nextjs-starter-blog) by Timothy Lin. The source code is available under the [MIT License](LICENSE), copyright (c) 2021 Timothy Lin and copyright (c) 2024-2026 Weslen Lakins.
+
+The MIT License covers the source code only. The blog posts, articles and other written content (including the files in `data/blog` and `data/authors`) and images of Weslen Lakins are © Weslen Lakins, all rights reserved. They are not licensed under the MIT License.
