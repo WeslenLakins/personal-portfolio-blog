@@ -80,6 +80,15 @@ module.exports = () => {
       ],
       unoptimized,
     },
+    async redirects() {
+      return [
+        {
+          source: '/projects',
+          destination: '/about',
+          permanent: true,
+        },
+      ]
+    },
     async headers() {
       return [
         {

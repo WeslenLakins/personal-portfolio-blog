@@ -2,9 +2,9 @@
 
 ![WTL Thoughts Logo](public/static/images/logo.png)
 
-Source for [www.weslakins.com](https://www.weslakins.com), the personal portfolio and blog of attorney Weslen T. Lakins. Read the [blog](https://www.weslakins.com/blog) or subscribe through the [RSS feed](https://www.weslakins.com/feed.xml).
+Source for [www.weslakins.com](https://www.weslakins.com), the personal blog of attorney Weslen T. Lakins. Read the [blog](https://www.weslakins.com/blog) or subscribe through the [RSS feed](https://www.weslakins.com/feed.xml).
 
-This site is my creative and professional outlet where I share detailed insights on law, technology, data security, and my various projects.
+This site is my creative and professional outlet where I share detailed insights on law, technology, and data security.
 
 ## Tech stack
 
@@ -83,12 +83,11 @@ The fields below are defined in [`contentlayer.config.ts`](contentlayer.config.t
 | [`data/siteMetadata.js`](data/siteMetadata.js) | Site-wide settings and integration configuration |
 | [`data/blog/`](data/blog/) | Blog posts |
 | [`data/authors/`](data/authors/) | Author profiles; [`default.mdx`](data/authors/default.mdx) also provides the About page |
-| [`data/projectsData.ts`](data/projectsData.ts) | Projects shown on the Projects page |
 | [`data/headerNavLinks.ts`](data/headerNavLinks.ts) | Navigation links |
 | [`public/`](public/) | Static assets such as images and favicons |
 | [`scripts/`](scripts/) | Post-build and RSS generation scripts |
 | [`faq/`](faq/) | Notes on adding custom MDX components and customizing search |
-| [`next.config.js`](next.config.js) | Next.js settings, including security headers |
+| [`next.config.js`](next.config.js) | Next.js settings, including security headers and the redirect from `/projects` to `/about` |
 | [`tailwind.config.js`](tailwind.config.js) | Tailwind CSS configuration |
 
 ## Deployment
