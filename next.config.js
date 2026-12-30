@@ -54,6 +54,32 @@ const securityHeaders = [
   },
 ]
 
+// Former tag slugs and the consolidated tags that replaced them.
+const tagRedirects = {
+  cybersecurity: 'technology',
+  linux: 'technology',
+  'commercial-law': 'contract-law',
+  'data-science': 'machine-learning',
+  foreclosure: 'property',
+  securitization: 'finance',
+  cryptography: 'privacy',
+  'virtual-reality': 'technology',
+  federalism: 'government',
+  'adverse-possession': 'property',
+  'prescriptive-easement': 'property',
+  arbitration: 'contract-law',
+  'civil-procedure': 'law',
+  'corporate-law': 'law',
+  'neural-networks': 'machine-learning',
+  'deep-learning': 'machine-learning',
+  internet: 'technology',
+  'intellectual-property': 'law',
+  'venture-capital': 'finance',
+  'legal-ethics': 'ethics',
+  confidentiality: 'privacy',
+  'access-to-justice': 'law',
+}
+
 const output = process.env.EXPORT ? 'export' : undefined
 const basePath = process.env.BASE_PATH || undefined
 const unoptimized = process.env.UNOPTIMIZED ? true : undefined
@@ -87,6 +113,17 @@ module.exports = () => {
           destination: '/about',
           permanent: true,
         },
+        ...Object.entries(tagRedirects).flatMap(([oldTag, newTag]) =>
+          [
+            ['', ''],
+            ['/page/:n', ''],
+            ['/feed.xml', '/feed.xml'],
+          ].map(([oldSuffix, newSuffix]) => ({
+            source: '/tags/' + oldTag + oldSuffix,
+            destination: '/tags/' + newTag + newSuffix,
+            permanent: true,
+          }))
+        ),
       ]
     },
     async headers() {
