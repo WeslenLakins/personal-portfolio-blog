@@ -1,4 +1,4 @@
-import { writeFileSync, mkdirSync } from 'fs'
+import { writeFileSync, mkdirSync, existsSync, readdirSync, unlinkSync, rmdirSync } from 'fs'
 import path from 'path'
 import { slug } from 'github-slugger'
 import { escape } from 'pliny/utils/htmlEscaper.js'
@@ -57,6 +57,20 @@ async function generateRSS(config, allBlogs, page = 'feed.xml') {
 }
 
 const rss = () => {
+  // Remove generated feeds left over from tags that no longer exist.
+  const tagsDir = path.join('.', 'public', 'tags')
+  if (existsSync(tagsDir)) {
+    for (const entry of readdirSync(tagsDir, { withFileTypes: true })) {
+      if (!entry.isDirectory() || Object.prototype.hasOwnProperty.call(tagData, entry.name)) {
+        continue
+      }
+      const dir = path.join(tagsDir, entry.name)
+      const feed = path.join(dir, 'feed.xml')
+      if (existsSync(feed)) unlinkSync(feed)
+      if (readdirSync(dir).length === 0) rmdirSync(dir)
+    }
+  }
+
   generateRSS(siteMetadata, allBlogs)
   console.log('RSS feed generated...')
 }
